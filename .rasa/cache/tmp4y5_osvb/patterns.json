@@ -1,0 +1,6 @@
+[
+  {
+    "name": "variable_sensor",
+    "pattern": "(\\bAT\\b|\\bTemperatura\\ ambiente\\b|\\bAP\\b|\\bPresión\\ ambiente\\b|\\bAH\\b|\\bHumedad\\ ambiente\\b|\\bAFDP\\b|\\bPresión\\ diferencial\\ del\\ filtro\\ de\\ aire\\b|\\bGTEP\\b|\\bPresión\\ de\\ escape\\ de\\ la\\ turbina\\ de\\ gas\\b|\\bTIT\\b|\\bTemperatura\\ de\\ entrada\\ de\\ la\\ turbina\\b|\\bTET\\b|\\bTemperatura\\ de\\ escape\\ de\\ la\\ turbina\\b|\\bCDP\\b|\\bPresión\\ de\\ descarga\\ del\\ compresor\\b|\\bNOX\\b|\\bÓxidos\\ de\\ nitrógeno\\b|\\bCO\\b|\\bMonóxido\\ de\\ carbono\\b)"
+  }
+]

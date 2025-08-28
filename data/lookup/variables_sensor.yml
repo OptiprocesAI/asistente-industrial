@@ -1,0 +1,25 @@
+# data/lookup/variables_sensor.yml
+version: "3.1"
+nlu:
+- lookup: variable_sensor
+  examples: |
+    - AT
+    - Temperatura ambiente
+    - AP
+    - Presión ambiente
+    - AH
+    - Humedad ambiente
+    - AFDP
+    - Presión diferencial del filtro de aire
+    - GTEP
+    - Presión de escape de la turbina de gas
+    - TIT
+    - Temperatura de entrada de la turbina
+    - TET
+    - Temperatura de escape de la turbina
+    - CDP
+    - Presión de descarga del compresor
+    - NOX
+    - Óxidos de nitrógeno
+    - CO
+    - Monóxido de carbono

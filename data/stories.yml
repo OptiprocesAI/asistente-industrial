@@ -1,0 +1,26 @@
+version: "3.1"
+
+stories:
+
+- story: saludo y despedida
+  steps:
+  - intent: saludar
+  - action: utter_saludar
+  - intent: despedirse
+  - action: utter_despedir
+
+- story: consultar una variable
+  steps:
+  - intent: saludar
+  - action: utter_saludar
+  - intent: consultar_variable_proceso
+    entities:
+    - variable_sensor: "TIT"
+  - action: action_consultar_variable
+  - action: utter_ask_what_else
+
+- story: identificar variable clave
+  steps:
+  - intent: identificar_variable_clave
+  - action: action_identificar_clave
+  - action: utter_ask_what_else

@@ -1,0 +1,100 @@
+version: "3.1"
+
+nlu:
+- intent: saludar
+  examples: |
+    - hey
+    - buenas
+    - hi
+    - qué tal
+    - good morning
+    - good evening
+    - buen día
+
+- intent: despedirse
+  examples: |
+    - adiós
+    - hasta luego
+    - chao
+    - nos vemos
+    - bye
+    - see you later
+
+- intent: consultar_variable_proceso
+  examples: |
+    - ¿cuál es el valor de la [TIT](variable_sensor)?
+    - dame la [presión de descarga del compresor](variable_sensor:CDP)
+    - ¿cómo está la [AFDP](variable_sensor)?
+    - quiero saber la [temperatura ambiente](variable_sensor:AT)
+    - [TET](variable_sensor)
+    - valor actual de la [Temperatura de entrada de la turbina](variable_sensor:TIT)
+    - muéstrame la [presión ambiente](variable_sensor:AP)
+    - ¿cuál es la [humedad ambiente](variable_sensor:AH)?
+    - dame el [GTEP](variable_sensor)
+    - cuál es el valor del [monóxido de carbono](variable_sensor:CO)
+    - quiero saber el valor del [CO](variable_sensor)
+    - dame el valor de los [óxidos de nitrógeno](variable_sensor:NOX)
+    - cuál es la [presión del filtro](variable_sensor:AFDP)
+
+- intent: identificar_variable_clave
+  examples: |
+    - ¿qué variable debo vigilar para optimizar el CO?
+    - ¿cuál es el factor más importante para las emisiones?
+    - ¿qué influye más en el CO?
+    - dime la variable más importante
+    - para optimizar, ¿qué debo mirar?
+
+
+- synonym: AT
+  examples: |
+    - Temperatura ambiente
+    - temperatura externa
+
+- synonym: AP
+  examples: |
+    - Presión ambiente
+    - presión externa
+
+- synonym: AH
+  examples: |
+    - Humedad ambiente
+    - humedad
+
+- synonym: AFDP
+  examples: |
+    - Presión diferencial del filtro de aire
+    - presión del filtro
+    - presión diferencial
+
+- synonym: GTEP
+  examples: |
+    - Presión de escape de la turbina de gas
+    - presión de escape
+    - presión de salida
+
+- synonym: TIT
+  examples: |
+    - Temperatura de entrada de la turbina
+    - temperatura de entrada
+
+- synonym: TET
+  examples: |
+    - Temperatura de escape de la turbina
+    - temperatura de escape
+    - temperatura de salida
+
+- synonym: CDP
+  examples: |
+    - Presión de descarga del compresor
+    - presión del compresor
+    - presión de descarga
+
+- synonym: NOX
+  examples: |
+    - Óxidos de nitrógeno
+    - gases de nitrogeno
+
+- synonym: CO
+  examples: |
+    - Monóxido de carbono
+    - gases de carbono

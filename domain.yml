@@ -1,0 +1,49 @@
+version: "3.1"
+
+intents:
+  - saludar
+  - despedirse
+  - consultar_variable_proceso
+  - identificar_variable_clave
+
+entities:
+ - variable_sensor
+
+slots:
+  variable_sensor:
+    type: categorical  # <--- CAMBIADO de 'text' a 'categorical'
+    values:            # <--- AÑADIDO
+      - AT
+      - AP
+      - AH
+      - AFDP
+      - GTEP
+      - TIT
+      - TET
+      - CDP
+      - NOX
+      - CO
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: variable_sensor
+
+
+responses:
+
+  utter_saludar:
+  - text: "¡Hola! Soy tu Asistente de Optimización de Procesos. ¿En qué te puedo ayudar hoy?"
+
+  utter_despedir:
+  - text: "¡Hasta luego! Que tengas un turno productivo."
+
+  utter_ask_what_else:
+  - text: "¿Hay algo más en lo que pueda ayudarte?"
+
+actions:
+  - action_consultar_variable
+  - action_identificar_clave
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

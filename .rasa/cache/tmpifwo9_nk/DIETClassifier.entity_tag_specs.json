@@ -1,0 +1,20 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-variable_sensor",
+      "2": "I-variable_sensor",
+      "3": "L-variable_sensor",
+      "4": "U-variable_sensor",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-variable_sensor": 1,
+      "I-variable_sensor": 2,
+      "L-variable_sensor": 3,
+      "U-variable_sensor": 4,
+      "O": 0
+    },
+    "num_tags": 5
+  }
+]
